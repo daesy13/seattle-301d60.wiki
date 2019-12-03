@@ -24,3 +24,9 @@ Placing the script at the end of the page before the closing </body> tag, it won
     </body>
 </html>
 ```
+
+## Pair Programing
+* Takes slightly longer, but produces higher-quality code.
+* The experience is more engaging and both programmers are more focused than if they were working alone.
+* The less experienced developer benefits from the experienced developer’s knowledge and guidance.
+* It is great for improving social skills.
